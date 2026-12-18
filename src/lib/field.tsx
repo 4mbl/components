@@ -1,4 +1,4 @@
-import colors from 'tailwindcss/colors';
+import type colors from 'tailwindcss/colors';
 import { cn } from './utils';
 import { useId } from 'react';
 
@@ -48,7 +48,7 @@ type FieldProps = {
 };
 
 const MIN_PASSWORD_LENGTH = 12 as const;
-const EMAIL_REGEX = '[^@\\s]+@[^@\\s]+\\.[^@\\s]{2,}' as const;
+const EMAIL_REGEX = String.raw`[^@\s]+@[^@\s]+\.[^@\s]{2,}`;
 
 /** Features:
  * - field state colors (valid, invalid, focus)
