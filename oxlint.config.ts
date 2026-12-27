@@ -1,1 +1,3 @@
-export { default } from '@4mbl/lint/react';
+import { reactConfig } from '@4mbl/lint/react';
+
+export default reactConfig();
